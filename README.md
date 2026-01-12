@@ -15,7 +15,7 @@ This project is intentionally flawed. Your tasks:
 
 
 Deliverables:
-- Working app (no crashes) that loads articles (from the fake API or a real one)
+- Working app (no crashes) that loads articles from API
 - README describing changes and tradeoffs
 - Optional: unit tests and small demo video
 
